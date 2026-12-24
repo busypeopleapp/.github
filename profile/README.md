@@ -31,6 +31,7 @@ BusyPeople brings a team's work together in one place:
 |---|---|
 | [server](https://github.com/busypeopleapp/server) | The API server, in Go: REST API, realtime events, calls and MCP |
 | [web](https://github.com/busypeopleapp/web) | The web app, in TypeScript and React, and its npm packages |
+| [cli](https://github.com/busypeopleapp/cli) | `bp`, the command line app, in Go: BusyPeople from the terminal, for people, scripts and coding agents |
 
 ## Host it yourself
 
@@ -39,11 +40,12 @@ BusyPeople brings a team's work together in one place:
 
 ## Build on it
 
+- Script any instance with [`bp`](https://github.com/busypeopleapp/cli#use), the command line app, or call any route of the API with `bp api`.
 - Write a bot with the [integration SDK](https://github.com/busypeopleapp/server/blob/main/pkg/integration/README.md).
 - Reuse the web app's packages, published on npm under [`@busypeople`](https://www.npmjs.com/org/busypeople).
 
 ## Contribute
 
-Read the contributing guide of the [server](https://github.com/busypeopleapp/server/blob/main/CONTRIBUTING.md) or the [web app](https://github.com/busypeopleapp/web/blob/main/CONTRIBUTING.md), then open your pull request to `next`, the branch of the next release.
+Read the contributing guide of the [server](https://github.com/busypeopleapp/server/blob/main/CONTRIBUTING.md), the [web app](https://github.com/busypeopleapp/web/blob/main/CONTRIBUTING.md) or the [command line app](https://github.com/busypeopleapp/cli/blob/main/CONTRIBUTING.md), then open your pull request to `next`, the branch of the next release.
 
-Found a security issue? Please don't open a public issue. Follow the security policy of the [server](https://github.com/busypeopleapp/server/blob/main/SECURITY.md) or the [web app](https://github.com/busypeopleapp/web/blob/main/SECURITY.md).
+Found a security issue? Please don't open a public issue. Follow the security policy of the [server](https://github.com/busypeopleapp/server/blob/main/SECURITY.md), the [web app](https://github.com/busypeopleapp/web/blob/main/SECURITY.md) or the [command line app](https://github.com/busypeopleapp/cli/blob/main/SECURITY.md).
