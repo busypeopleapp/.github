@@ -32,6 +32,8 @@ BusyPeople brings a team's work together in one place:
 | [server](https://github.com/busypeopleapp/server) | The API server, in Go: REST API, realtime events, calls and MCP |
 | [web](https://github.com/busypeopleapp/web) | The web app, in TypeScript and React, and its npm packages |
 | [cli](https://github.com/busypeopleapp/cli) | `bp`, the command line app, in Go: BusyPeople from the terminal, for people, scripts and coding agents |
+| [desktop](https://github.com/busypeopleapp/desktop) | The desktop app for macOS, Windows and Linux, in Go and React. In progress: nothing to install yet |
+| [docs](https://github.com/busypeopleapp/docs) | The documentation and help site, [docs.busypeople.app](https://docs.busypeople.app), in English and French |
 
 ## Host it yourself
 
@@ -46,6 +48,6 @@ BusyPeople brings a team's work together in one place:
 
 ## Contribute
 
-Read the contributing guide of the [server](https://github.com/busypeopleapp/server/blob/main/CONTRIBUTING.md), the [web app](https://github.com/busypeopleapp/web/blob/main/CONTRIBUTING.md) or the [command line app](https://github.com/busypeopleapp/cli/blob/main/CONTRIBUTING.md), then open your pull request to `next`, the branch of the next release.
+Read the contributing guide of the [server](https://github.com/busypeopleapp/server/blob/main/CONTRIBUTING.md), the [web app](https://github.com/busypeopleapp/web/blob/main/CONTRIBUTING.md), the [command line app](https://github.com/busypeopleapp/cli/blob/main/CONTRIBUTING.md), the [desktop app](https://github.com/busypeopleapp/desktop/blob/main/CONTRIBUTING.md) or the [documentation](https://github.com/busypeopleapp/docs/blob/main/CONTRIBUTING.md), then open your pull request to `next`, the branch of the next release.
 
-Found a security issue? Please don't open a public issue. Follow the security policy of the [server](https://github.com/busypeopleapp/server/blob/main/SECURITY.md), the [web app](https://github.com/busypeopleapp/web/blob/main/SECURITY.md) or the [command line app](https://github.com/busypeopleapp/cli/blob/main/SECURITY.md).
+Found a security issue? Please don't open a public issue. Follow the security policy of the [server](https://github.com/busypeopleapp/server/blob/main/SECURITY.md), the [web app](https://github.com/busypeopleapp/web/blob/main/SECURITY.md), the [command line app](https://github.com/busypeopleapp/cli/blob/main/SECURITY.md), the [desktop app](https://github.com/busypeopleapp/desktop/blob/main/SECURITY.md) or the [documentation](https://github.com/busypeopleapp/docs/blob/main/SECURITY.md).
