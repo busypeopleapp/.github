@@ -8,9 +8,12 @@
 
 <h3 align="center"><a href="https://busypeople.app">Discover BusyPeople and join the beta at busypeople.app →</a></h3>
 
+<p align="center"><a href="https://docs.busypeople.app">Read the documentation at docs.busypeople.app →</a></p>
+
 <p align="center">
   <a href="https://www.npmjs.com/org/busypeople"><img src="https://img.shields.io/npm/v/@busypeople/ui?label=npm%20%40busypeople" alt="npm packages"></a>
   <a href="https://pkg.go.dev/busypeople.tech/server"><img src="https://pkg.go.dev/badge/busypeople.tech/server.svg" alt="Go Reference"></a>
+  <a href="https://docs.busypeople.app"><img src="https://img.shields.io/badge/docs-docs.busypeople.app-blue" alt="Documentation"></a>
   <a href="https://github.com/busypeopleapp/server/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
 
@@ -25,6 +28,10 @@ BusyPeople brings a team's work together in one place:
 
 **[Start at busypeople.app](https://busypeople.app)**, or host it yourself: the code is free to use and change under the MIT License.
 
+## Documentation
+
+**[docs.busypeople.app](https://docs.busypeople.app)** has the help for using BusyPeople, the guides to host it yourself and the reference of the `bp` command line, in English and French.
+
 ## Repositories
 
 | Repository | What it is |
@@ -33,7 +40,7 @@ BusyPeople brings a team's work together in one place:
 | [web](https://github.com/busypeopleapp/web) | The web app, in TypeScript and React, and its npm packages |
 | [cli](https://github.com/busypeopleapp/cli) | `bp`, the command line app, in Go: BusyPeople from the terminal, for people, scripts and coding agents |
 | [desktop](https://github.com/busypeopleapp/desktop) | The desktop app for macOS, Windows and Linux, in Go and React. In progress: nothing to install yet |
-| [docs](https://github.com/busypeopleapp/docs) | The documentation and help site, [docs.busypeople.app](https://docs.busypeople.app), in English and French |
+| [docs](https://github.com/busypeopleapp/docs) | The source of the documentation and help site |
 
 ## Host it yourself
 
