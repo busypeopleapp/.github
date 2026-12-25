@@ -39,7 +39,7 @@ BusyPeople brings a team's work together in one place:
 | [server](https://github.com/busypeopleapp/server) | The API server, in Go: REST API, realtime events, calls and MCP |
 | [web](https://github.com/busypeopleapp/web) | The web app, in TypeScript and React, and its npm packages |
 | [cli](https://github.com/busypeopleapp/cli) | `bp`, the command line app, in Go: BusyPeople from the terminal, for people, scripts and coding agents |
-| [desktop](https://github.com/busypeopleapp/desktop) | The desktop app for macOS, Windows and Linux, in Go and React. In progress: nothing to install yet |
+| [desktop](https://github.com/busypeopleapp/desktop) | The desktop app for macOS, Windows and Linux, in Go and React. In beta: [download it](https://github.com/busypeopleapp/desktop/releases) |
 | [docs](https://github.com/busypeopleapp/docs) | The source of the documentation and help site |
 
 ## Host it yourself
