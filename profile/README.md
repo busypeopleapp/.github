@@ -10,6 +10,8 @@
 
 <p align="center"><a href="https://docs.busypeople.app">Read the documentation at docs.busypeople.app →</a></p>
 
+<p align="center"><a href="https://blog.busypeople.app">Read how we build it at blog.busypeople.app →</a></p>
+
 <p align="center">
   <a href="https://www.npmjs.com/org/busypeople"><img src="https://img.shields.io/npm/v/@busypeople/ui?label=npm%20%40busypeople" alt="npm packages"></a>
   <a href="https://pkg.go.dev/busypeople.tech/server"><img src="https://pkg.go.dev/badge/busypeople.tech/server.svg" alt="Go Reference"></a>
@@ -41,6 +43,7 @@ BusyPeople brings a team's work together in one place:
 | [cli](https://github.com/busypeopleapp/cli) | `bp`, the command line app, in Go: BusyPeople from the terminal, for people, scripts and coding agents |
 | [desktop](https://github.com/busypeopleapp/desktop) | The desktop app for macOS, Windows and Linux, in Go and React. In beta: [download it](https://github.com/busypeopleapp/desktop/releases) |
 | [docs](https://github.com/busypeopleapp/docs) | The source of the documentation and help site |
+| [blog](https://github.com/busypeopleapp/blog) | The source of [our technical blog](https://blog.busypeople.app): how BusyPeople is built, in English and French |
 
 ## Host it yourself
 
