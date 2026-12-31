@@ -19,6 +19,9 @@
   <a href="https://github.com/busypeopleapp/server/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
 
+<img width="2400" height="1800" alt="busypeople-reddit-announcement" src="https://github.com/user-attachments/assets/4134f7ac-df7a-4c8f-9c5c-d0b7d3c5d240" />
+
+
 BusyPeople brings a team's work together in one place:
 
 - **Projects and tasks**
